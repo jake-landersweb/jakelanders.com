@@ -24,7 +24,7 @@ export const site: Site = {
     },
     {
       "label": "Twitter",
-      "href": "https://mobile.twitter.com/xchecksports"
+      "href": "https://x.com/jakerlanders"
     }
   ],
   "jobs": [
