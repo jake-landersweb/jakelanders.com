@@ -4,7 +4,7 @@ export const site: Site = {
   "name": "Jake Landers",
   "tagline": "I build things: apps, infrastructure, and whatever else I get curious about.",
   "bio": [
-    "I'm a software engineer in New York City. My day job is on the platform team at Vantage, where I build telemetry ingestion that costs a fraction of what the big vendors charge. Nights and weekends, I ship my own products: a social food app, an app that turns saved posts into places to go, and a sports team manager that has been through three rewrites.",
+    "I'm a software engineer in New York City. My day job is on the platform team at Vantage, where I build telemetry ingestion that costs a fraction of what the big vendors charge. Nights and weekends, I build Pigeon, which turns the posts you save into things you can use, and Crosscheck, which helps run rec hockey teams. I also run Landersweb, a software studio, with my dad.",
     "I'm all over the stack, and I like it that way. I've built native and cross-platform mobile apps, web apps, database operators on Kubernetes, OpenTelemetry pipelines on AWS, LLM extraction pipelines, and a neural network from scratch in Dart. I also spent a few years teaching computational research tools to students and professors."
   ],
   "location": "New York, NY",
@@ -63,95 +63,72 @@ export const site: Site = {
   "education": [],
   "projects": [
     {
-      "name": "finds",
-      "year": "2026",
-      "blurb": "A social app for scanning, ranking, and sharing snacks, drinks, and pantry staples, built with Steven Cloud. The pairwise ranking logic is shared between the mobile client and the backend, and background workers ingest and enrich the product catalog.",
+      "name": "Pigeon",
+      "year": "2025–Present",
+      "blurb": "Share a Reel, TikTok or link and get back something you can use: places on a map, a grocery list, a workout, or a date on your calendar. You can also connect Claude or ChatGPT to ask about what you've saved. It started out as Envoyr, a travel app.",
       "tech": [
         "TypeScript",
         "React Native",
-        "Expo",
+        "Swift",
         "Hono",
-        "PostgreSQL",
-        "Typesense"
-      ],
-      "links": [
-        {
-          "label": "Website",
-          "href": "https://finds.nyc"
-        },
-        {
-          "label": "App Store",
-          "href": "https://apps.apple.com/us/app/finds-snacks-with-friends/id6798069948"
-        }
-      ]
-    },
-    {
-      "name": "Envoyr",
-      "year": "2025–2026",
-      "blurb": "Pulls real places out of shared social posts, articles, and screenshots, then surfaces nearby saves with location-triggered nudges. Uses LLM extraction, Overture Maps place resolution in DuckDB, offline sync, and native iOS background scoring. Now being rebuilt as Places.",
-      "tech": [
-        "TypeScript",
-        "React Native",
         "PostgreSQL / PostGIS",
         "PowerSync",
-        "DuckDB",
-        "Swift"
+        "DuckDB"
       ],
       "links": [
         {
           "label": "Website",
-          "href": "https://envoyr.app"
-        },
-        {
-          "label": "App Store",
-          "href": "https://apps.apple.com/app/envoyr/id6758253836"
+          "href": "https://sendtopigeon.com"
         }
       ]
     },
     {
-      "name": "Crosscheck Sports",
-      "year": "2022–2026",
-      "blurb": "Team management for recreational sports: rosters, schedules, and attendance. The original Flutter app is being rewritten as a web app that imports league schedules with deterministic scrapers and AI-generated extraction recipes, and collects attendance by text message.",
+      "name": "Crosscheck",
+      "year": "2022–Present",
+      "blurb": "Runs a rec hockey team from its league's website. It checks the league site every night, keeps games, rosters and stats up to date, and texts players who opt in to ask if they're playing. Players can reply without an app. I built the first version for my college team. The current one is in alpha.",
       "tech": [
         "TypeScript",
         "TanStack Start",
+        "React Native",
         "Hono",
-        "PostgreSQL",
-        "Telnyx",
-        "Flutter"
+        "PostgreSQL"
       ],
       "links": [
         {
           "label": "Website",
-          "href": "https://www.crosschecksports.com"
-        },
-        {
-          "label": "App Store",
-          "href": "https://apps.apple.com/us/app/crosscheck-sports/id1585600361"
-        },
-        {
-          "label": "Google Play",
-          "href": "https://play.google.com/store/apps/details?id=com.landersweb.pnflutter"
+          "href": "https://crosschecksports.com"
         }
       ]
     },
     {
       "name": "Workout Notepad",
-      "year": "Retired 2025",
-      "blurb": "An exercise tracker for weight lifting, with fast workout logging and progress visualizations.",
-      "tech": [],
-      "links": []
-    },
-    {
-      "name": "Calorie Me",
-      "blurb": "A calorie tracker built over a weekend in SwiftUI. It uses a custom document database for persistent storage.",
+      "year": "2023–Present",
+      "blurb": "A workout tracker for lifting, with fast logging and progress charts. The original Flutter app is still on the App Store while I rebuild it in React Native.",
       "tech": [
-        "SwiftUI"
+        "TypeScript",
+        "React Native",
+        "Flutter",
+        "Go"
       ],
       "links": [
         {
           "label": "App Store",
-          "href": "https://apps.apple.com/us/app/calorie-me/id1608922326"
+          "href": "https://apps.apple.com/us/app/workout-notepad/id6453561144"
+        }
+      ]
+    },
+    {
+      "name": "previewctl",
+      "blurb": "A command-line tool that gives each branch its own development environment, with a separate worktree, containers, ports and a cloned Postgres database. It runs locally or on a remote machine.",
+      "tech": [
+        "Go",
+        "Docker",
+        "PostgreSQL"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "href": "https://github.com/jake-landersweb/previewctl"
         }
       ]
     },
@@ -163,12 +140,21 @@ export const site: Site = {
       ],
       "links": [
         {
-          "label": "Demo",
-          "href": "https://nn.jakelanders.com"
-        },
-        {
           "label": "Source",
-          "href": "https://github.com/jake-landersweb/dart_nn"
+          "href": "https://github.com/jake-landersweb/neural_network"
+        }
+      ]
+    },
+    {
+      "name": "Calorie Me",
+      "blurb": "A calorie tracker built over a weekend in SwiftUI. It uses a custom document database for persistent storage.",
+      "tech": [
+        "SwiftUI"
+      ],
+      "links": [
+        {
+          "label": "App Store",
+          "href": "https://apps.apple.com/us/app/calorie-me/id1608922326"
         }
       ]
     }
