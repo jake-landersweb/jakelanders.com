@@ -25,7 +25,7 @@ function JobList({ jobs }: { jobs: Job[] }) {
       {jobs.map((job) => (
         <li key={`${job.org}-${job.role}`}>
           <div className="row-head">
-            <strong>{job.org}</strong>
+            <strong>{job.href ? <a href={job.href}>{job.org}</a> : job.org}</strong>
             <span className="muted">{job.dates}</span>
           </div>
           <p className="muted">{job.role}</p>

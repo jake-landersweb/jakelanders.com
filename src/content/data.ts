@@ -47,10 +47,11 @@ export const site: Site = {
       "blurb": "I worked on a database-as-a-service system hosted on AWS EKS, with custom operators and manifest state management in CUE."
     },
     {
-      "org": "Sapphire",
+      "org": "Landersweb",
+      "href": "https://landersweb.com/",
       "role": "Software development",
       "dates": "January 2022 - Present",
-      "blurb": "I work on software for businesses at a small agency. The agency now focuses on helping businesses adopt AI."
+      "blurb": "I run a small studio with my dad, Kevin. We look after the software businesses depend on and build AI into the work they still do by hand."
     },
     {
       "org": "Computational research workshops",
